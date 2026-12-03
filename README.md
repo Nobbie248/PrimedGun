@@ -40,6 +40,8 @@ For SteamOS, see [BUILDING-STEAMOS.md](BUILDING-STEAMOS.md).
 For macOS, see the [PrimedGun-Mac fork](https://github.com/gperkins345/PrimedGun-Mac) by [gperkins345](https://github.com/gperkins345).
 
 For Steam Frame, see the [Steam Frame integration branch](https://github.com/Nobbie248/PrimedGun/tree/integration/steam-frame) and its [setup instructions](https://github.com/Nobbie248/PrimedGun/blob/integration/steam-frame/STEAM_FRAME.md), contributed by [simplysanatori](https://github.com/simplysanatori). Steam Frame support is being tested separately from `main`.
+Alternatively, check out this fork of the native primedgun port on Steam Frame: 
+https://github.com/simplysanatori/PrimedFrame
 
 ## Features
 
